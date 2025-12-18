@@ -1,0 +1,46 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+env/
+
+# =========================
+# Airflow
+# =========================
+airflow.db
+airflow.cfg
+webserver_config.py
+airflow_logs/
+logs/
+
+# =========================
+# Docker
+# =========================
+*.log
+docker-compose.override.yml
+
+# =========================
+# Data & Volumes (DO NOT COMMIT)
+# =========================
+data/
+minio_data/
+postgres_data/
+
+# =========================
+# OS / Editor junk
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Jupyter (if any)
+# =========================
+.ipynb_checkpoints/
